@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EVENT HUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" crossorigin href="/assets/index-CgYhdrcB.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>EVENT HUB</h1>
+  <p>Inter-College Event Network</p>
+  <div id="countdown"></div>
+  <a href="#events" class="btn">View Events</a>
+</header>
+
+<nav>
+  <a href="#events">Events</a>
+  <a href="#fees">Registration Fees</a>
+  <a href="#register">Register</a>
+  <a href="#create-event">Create Event</a>
+</nav>
+
+<!-- EVENTS -->
+<section id="events" class="reveal">
+  <div class="card">
+    <h2>College Events</h2>
+
+    <div class="event-grid">
+      <div class="event-card">
+        <h3>HACK NEXUS – MIT</h3>
+        <p>📍 Chennai</p>
+        <p>📅 March 15–16, 2026</p>
+        <p>Status: <span class="open">Open</span></p>
+      </div>
+
+      <div class="event-card">
+        <h3>HACK NEXUS – NIT</h3>
+        <p>📍 Trichy</p>
+        <p>📅 April 5–6, 2026</p>
+        <p>Status: <span class="open">Open</span></p>
+      </div>
+
+      <div class="event-card">
+        <h3>HACK NEXUS – VIT</h3>
+        <p>📍 Vellore</p>
+        <p>📅 May 10–11, 2026</p>
+        <p>Status: <span class="soon">Upcoming</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEES -->
+<section id="fees" class="reveal">
+  <div class="card">
+    <h2>Registration Fee</h2>
+
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Student</h3>
+        <p>₹499 / team</p>
+      </div>
+      <div class="price-card">
+        <h3>Professional</h3>
+        <p>₹999 / team</p>
+      </div>
+      <div class="price-card">
+        <h3>Early Bird</h3>
+        <p>₹299 / team</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section id="register" class="reveal">
+  <div class="card">
+    <h2>Team Registration</h2>
+
+    <form id="regForm">
+      <input type="text" placeholder="College Name" required>
+      <input type="text" placeholder="Team Name" required>
+      <input type="text" placeholder="Team Leader Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="number" min="1" max="5" placeholder="Members (1–5)" required>
+      <textarea placeholder="Member names (comma separated)"></textarea>
+      <button type="submit">Register Team</button>
+    </form>
+  </div>
+</section>
+
+<!-- CREATE EVENT (HOST ONLY) -->
+<section id="create-event" class="reveal">
+  <div class="card">
+    <h2>🔒 Create Event (Host Only)</h2>
+
+    <!-- PASSWORD CHECK -->
+    <div id="passwordBox">
+      <input type="password" id="hostPassword" placeholder="Enter Host Password">
+      <button onclick="checkPassword()">Unlock</button>
+    </div>
+
+    <!-- CREATE EVENT FORM -->
+    <div id="createEventForm" style="display:none; margin-top:20px;">
+      <input type="text" placeholder="Event Name" required>
+      <input type="text" placeholder="College Name" required>
+      <input type="text" placeholder="Location" required>
+      <input type="date" required>
+      <textarea placeholder="Event Description"></textarea>
+      <button>Create Event</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 HACK NEXUS | Multi-College Hackathon Network</p>
+</footer>
+
+<script>
+  function checkPassword() {
+    const pass = document.getElementById("hostPassword").value;
+    if (pass === "2007") {
+      document.getElementById("passwordBox").style.display = "none";
+      document.getElementById("createEventForm").style.display = "block";
+      alert("Access Granted ✅");
+    } else {
+      alert("Wrong Password ❌");
+    }
+  }
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
